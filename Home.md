@@ -1,1 +1,1 @@
-Welcome to the java-dominicano-comite-ejecutivo wiki!
+¡Bienvenido a la wiki del comité ejecutivo de la comunidad Java de República Dominicana!
