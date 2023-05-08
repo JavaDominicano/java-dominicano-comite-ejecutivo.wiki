@@ -12,6 +12,10 @@ Luego de evaluar si la propuesta cumple con todos nuestros requerimientos, hacem
 * Solicitar agendar evento en zoom
 *  Social media push (Promocionar el evento en las diferentes redes sociales la comunidad)
 
+## Actividades a realizar el día del evento
+* Inicie sesión en la reunión de Zoom 5 minutos antes del inicio de la presentación. Asegúrese de tener acceso de zoom de administrador. Unirse a la llamada antes de 10 minutos antes de la reunión programada dará como resultado el mensaje "Esperando a que el anfitrión inicie la reunión".
+
+
 ## Actividades a realizar después de la presentación
 * Solicitar la grabación del vídeo
 * Subir vídeo del evento al canal de youtube de la comunidad
